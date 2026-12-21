@@ -155,7 +155,7 @@
       state[which].forEach((item,i)=>{
         const slot=element('div','slot');
         const head=element('div','slothead');
-        head.append(element('b',null,(i+1)+'つめのセット　順番倍率 ×'+fmt(POSITION_RATES[i])));
+        head.append(element('b',null,(i+1)+'回目のフリー演技　順番倍率 ×'+fmt(POSITION_RATES[i])));
         const buttons=element('div','row');
         for(const [symbol,delta] of [['↑',-1],['↓',1]]) {
           const b=element('button','tiny',symbol);
